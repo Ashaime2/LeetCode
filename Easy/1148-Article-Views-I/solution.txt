@@ -1,0 +1,12 @@
+// ═══════════════════════════════════════════════════════
+//  Problem  : 1148. Article Views I
+//  URL      : https://leetcode.com/problems/article-views-i/submissions/2208740086/?envType=study-plan-v2&envId=top-sql-50
+//  Difficulty : Easy
+//  Language : chooseatype
+//  Solved   : December 3, 2026
+// ═══════════════════════════════════════════════════════
+
+# Write your MySQL query statement below
+SELECT DISTINCT author_id id FROM Views
+WHERE author_id = viewer_id
+ORDER BY author_id ASC
