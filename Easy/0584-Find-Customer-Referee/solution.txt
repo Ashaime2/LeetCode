@@ -1,0 +1,12 @@
+// ═══════════════════════════════════════════════════════
+//  Problem  : 0584. Find Customer Referee
+//  URL      : https://leetcode.com/problems/find-customer-referee/submissions/2208735982/?envType=study-plan-v2&envId=top-sql-50
+//  Difficulty : Easy
+//  Language : unknown
+//  Solved   : December 3, 2026
+// ═══════════════════════════════════════════════════════
+
+# Write your MySQL query statement below
+SELECT name FROM Customer 
+WHERE referee_id != 2 
+OR referee_id IS null;
