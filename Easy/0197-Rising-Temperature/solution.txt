@@ -1,0 +1,12 @@
+// ═══════════════════════════════════════════════════════
+//  Problem  : 0197. Rising Temperature
+//  URL      : https://leetcode.com/problems/rising-temperature/submissions/2208759540/?envType=study-plan-v2&envId=top-sql-50
+//  Difficulty : Easy
+//  Language : chooseatype
+//  Solved   : December 3, 2026
+// ═══════════════════════════════════════════════════════
+
+# Write your MySQL query statement below
+SELECT b.id Id FROM Weather a JOIN Weather b
+ON b.recordDate = DATE_ADD(a.recordDate, INTERVAL 1 DAY)
+WHERE a.temperature<b.temperature;
