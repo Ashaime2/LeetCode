@@ -4,8 +4,8 @@
 
 ## 📊 Progress
 
-![Total](https://img.shields.io/badge/Total-62-blue?style=flat-square)
-![Easy](https://img.shields.io/badge/Easy-42-brightgreen?style=flat-square)
+![Total](https://img.shields.io/badge/Total-63-blue?style=flat-square)
+![Easy](https://img.shields.io/badge/Easy-43-brightgreen?style=flat-square)
 ![Medium](https://img.shields.io/badge/Medium-18-yellow?style=flat-square)
 ![Hard](https://img.shields.io/badge/Hard-2-red?style=flat-square)
 
@@ -66,6 +66,7 @@
 | 0169 | [Majority Element](https://leetcode.com/problems/majority-element/) | 🟢 Easy | `Python` | Jul 29, 2026 |
 | 0169 | [Majority Element](https://leetcode.com/problems/majority-element/submissions/2086263561/) | 🟢 Easy | `chooseatype` | Jul 29, 2026 |
 | 0584 | [Find Customer Referee](https://leetcode.com/problems/find-customer-referee/submissions/2208735982/?envType=study-plan-v2&envId=top-sql-50) | 🟢 Easy | `unknown` | Dec 3, 2026 |
+| 0595 | [Big Countries](https://leetcode.com/problems/big-countries/submissions/2208738317/?envType=study-plan-v2&envId=top-sql-50) | 🟢 Easy | `chooseatype` | Dec 3, 2026 |
 | 0628 | [Maximum Product of Three Numbers](https://leetcode.com/problems/maximum-product-of-three-numbers/submissions/2095483630/?envType=daily-question&envId=2026-07-30) | 🟢 Easy | `chooseatype` | Aug 5, 2026 |
 | 1757 | [Recyclable and Low Fat Products](https://leetcode.com/problems/recyclable-and-low-fat-products/submissions/2208733017/?envType=study-plan-v2&envId=top-sql-50) | 🟢 Easy | `chooseatype` | Dec 3, 2026 |
 | 1757 | [Recyclable and Low Fat Products](https://leetcode.com/problems/recyclable-and-low-fat-products/submissions/2208733822/?envType=study-plan-v2&envId=top-sql-50) | 🟢 Easy | `MySQL` | Dec 3, 2026 |
@@ -75,4 +76,4 @@
 | 3536 | [Maximum Product of Two Digits](https://leetcode.com/problems/maximum-product-of-two-digits/submissions/2088755210/?envType=daily-question&envId=2026-07-30) | 🟢 Easy | `chooseatype` | Jul 31, 2026 |
 
 ---
-*Last updated: Thu, 03 Dec 2026 15:43:26 GMT*
+*Last updated: Thu, 03 Dec 2026 15:46:53 GMT*
