@@ -4,8 +4,8 @@
 
 ## 📊 Progress
 
-![Total](https://img.shields.io/badge/Total-69-blue?style=flat-square)
-![Easy](https://img.shields.io/badge/Easy-49-brightgreen?style=flat-square)
+![Total](https://img.shields.io/badge/Total-70-blue?style=flat-square)
+![Easy](https://img.shields.io/badge/Easy-50-brightgreen?style=flat-square)
 ![Medium](https://img.shields.io/badge/Medium-18-yellow?style=flat-square)
 ![Hard](https://img.shields.io/badge/Hard-2-red?style=flat-square)
 
@@ -65,6 +65,7 @@
 | 0168 | [Excel Sheet Column Title](https://leetcode.com/problems/excel-sheet-column-title/) | 🟢 Easy | `chooseatype` | Jul 30, 2026 |
 | 0169 | [Majority Element](https://leetcode.com/problems/majority-element/) | 🟢 Easy | `Python` | Jul 29, 2026 |
 | 0169 | [Majority Element](https://leetcode.com/problems/majority-element/submissions/2086263561/) | 🟢 Easy | `chooseatype` | Jul 29, 2026 |
+| 0197 | [Rising Temperature](https://leetcode.com/problems/rising-temperature/submissions/2208759540/?envType=study-plan-v2&envId=top-sql-50) | 🟢 Easy | `chooseatype` | Dec 3, 2026 |
 | 0584 | [Find Customer Referee](https://leetcode.com/problems/find-customer-referee/submissions/2208735982/?envType=study-plan-v2&envId=top-sql-50) | 🟢 Easy | `unknown` | Dec 3, 2026 |
 | 0595 | [Big Countries](https://leetcode.com/problems/big-countries/submissions/2208738317/?envType=study-plan-v2&envId=top-sql-50) | 🟢 Easy | `chooseatype` | Dec 3, 2026 |
 | 0628 | [Maximum Product of Three Numbers](https://leetcode.com/problems/maximum-product-of-three-numbers/submissions/2095483630/?envType=daily-question&envId=2026-07-30) | 🟢 Easy | `chooseatype` | Aug 5, 2026 |
@@ -82,4 +83,4 @@
 | 3536 | [Maximum Product of Two Digits](https://leetcode.com/problems/maximum-product-of-two-digits/submissions/2088755210/?envType=daily-question&envId=2026-07-30) | 🟢 Easy | `chooseatype` | Jul 31, 2026 |
 
 ---
-*Last updated: Thu, 03 Dec 2026 16:09:33 GMT*
+*Last updated: Thu, 03 Dec 2026 16:16:43 GMT*
