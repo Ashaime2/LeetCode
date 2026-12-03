@@ -1,0 +1,13 @@
+// ═══════════════════════════════════════════════════════
+//  Problem  : 0577. Employee Bonus
+//  URL      : https://leetcode.com/problems/employee-bonus/submissions/2208773313/?envType=study-plan-v2&envId=top-sql-50
+//  Difficulty : Easy
+//  Language : chooseatype
+//  Solved   : December 3, 2026
+// ═══════════════════════════════════════════════════════
+
+# Write your MySQL query statement below
+SELECT e.name, b.bonus
+FROM Employee e LEFT JOIN Bonus b 
+ON e.empId = b.empId
+WHERE b.bonus < 1000 OR b.bonus IS null;
