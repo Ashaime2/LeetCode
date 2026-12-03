@@ -1,0 +1,15 @@
+// ═══════════════════════════════════════════════════════
+//  Problem  : 1934. Confirmation Rate
+//  URL      : https://leetcode.com/problems/confirmation-rate/submissions/2208929338/?envType=study-plan-v2&envId=top-sql-50
+//  Difficulty : Medium
+//  Language : chooseatype
+//  Solved   : December 3, 2026
+// ═══════════════════════════════════════════════════════
+
+# Write your MySQL query statement below
+SELECT s.user_id, ROUND(COALESCE(ta.confirmed/ta.total, 0), 2)  confirmation_rate
+FROM(
+    SELECT conf.user_id, SUM(conf.action='confirmed') confirmed, COUNT(*) total FROM Confirmations conf
+    GROUP BY conf.user_id
+) ta RIGHT JOIN Signups s
+ON s.user_id = ta.user_id
