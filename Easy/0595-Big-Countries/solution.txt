@@ -1,0 +1,11 @@
+// ═══════════════════════════════════════════════════════
+//  Problem  : 0595. Big Countries
+//  URL      : https://leetcode.com/problems/big-countries/submissions/2208738317/?envType=study-plan-v2&envId=top-sql-50
+//  Difficulty : Easy
+//  Language : chooseatype
+//  Solved   : December 3, 2026
+// ═══════════════════════════════════════════════════════
+
+# Write your MySQL query statement below
+SELECT name, population, area FROM World
+WHERE population >=25000000 OR area >= 3000000;
