@@ -1,0 +1,12 @@
+// ═══════════════════════════════════════════════════════
+//  Problem  : 2356. Number of Unique Subjects Taught by Each Teacher
+//  URL      : https://leetcode.com/problems/number-of-unique-subjects-taught-by-each-teacher/submissions/2209198592/?envType=study-plan-v2&envId=top-sql-50
+//  Difficulty : Easy
+//  Language : chooseatype
+//  Solved   : December 4, 2026
+// ═══════════════════════════════════════════════════════
+
+# Write your MySQL query statement below
+SELECT t.teacher_id, COUNT(DISTINCT subject_id) cnt
+FROM Teacher t
+GROUP BY t.teacher_id
