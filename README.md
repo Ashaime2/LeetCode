@@ -4,8 +4,8 @@
 
 ## 📊 Progress
 
-![Total](https://img.shields.io/badge/Total-78-blue?style=flat-square)
-![Easy](https://img.shields.io/badge/Easy-55-brightgreen?style=flat-square)
+![Total](https://img.shields.io/badge/Total-79-blue?style=flat-square)
+![Easy](https://img.shields.io/badge/Easy-56-brightgreen?style=flat-square)
 ![Medium](https://img.shields.io/badge/Medium-21-yellow?style=flat-square)
 ![Hard](https://img.shields.io/badge/Hard-2-red?style=flat-square)
 
@@ -76,6 +76,7 @@
 | 1068 | [Product Sales Analysis I](https://leetcode.com/problems/product-sales-analysis-i/submissions/2208749033/?envType=study-plan-v2&envId=top-sql-50) | 🟢 Easy | `chooseatype` | Dec 3, 2026 |
 | 1068 | [Product Sales Analysis I](https://leetcode.com/problems/product-sales-analysis-i/submissions/2208749406/?envType=study-plan-v2&envId=top-sql-50) | 🟢 Easy | `MySQL` | Dec 3, 2026 |
 | 1148 | [Article Views I](https://leetcode.com/problems/article-views-i/submissions/2208740086/?envType=study-plan-v2&envId=top-sql-50) | 🟢 Easy | `chooseatype` | Dec 3, 2026 |
+| 1251 | [Average Selling Price](https://leetcode.com/problems/average-selling-price/submissions/2209172539/?envType=study-plan-v2&envId=top-sql-50) | 🟢 Easy | `chooseatype` | Dec 4, 2026 |
 | 1280 | [Students and Examinations](https://leetcode.com/problems/students-and-examinations/submissions/2208781621/?envType=study-plan-v2&envId=top-sql-50) | 🟢 Easy | `chooseatype` | Dec 3, 2026 |
 | 1280 | [Students and Examinations](https://leetcode.com/problems/students-and-examinations/submissions/2208781621/?envType=study-plan-v2&envId=top-sql-50) | 🟢 Easy | `MySQL` | Dec 3, 2026 |
 | 1378 | [Replace Employee ID With The Unique Identifier](https://leetcode.com/problems/replace-employee-id-with-the-unique-identifier/submissions/2208746710/?envType=study-plan-v2&envId=top-sql-50) | 🟢 Easy | `chooseatype` | Dec 3, 2026 |
@@ -91,4 +92,4 @@
 | 3536 | [Maximum Product of Two Digits](https://leetcode.com/problems/maximum-product-of-two-digits/submissions/2088755210/?envType=daily-question&envId=2026-07-30) | 🟢 Easy | `chooseatype` | Jul 31, 2026 |
 
 ---
-*Last updated: Fri, 04 Dec 2026 07:25:52 GMT*
+*Last updated: Fri, 04 Dec 2026 07:38:39 GMT*
