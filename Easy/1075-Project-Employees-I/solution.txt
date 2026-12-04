@@ -1,6 +1,6 @@
 // ═══════════════════════════════════════════════════════
 //  Problem  : 1075. Project Employees I
-//  URL      : https://leetcode.com/problems/project-employees-i/submissions/2209175914/?envType=study-plan-v2&envId=top-sql-50
+//  URL      : https://leetcode.com/problems/project-employees-i/?envType=study-plan-v2&envId=top-sql-50
 //  Difficulty : Easy
 //  Language : chooseatype
 //  Solved   : December 4, 2026
