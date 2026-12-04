@@ -1,0 +1,13 @@
+// ═══════════════════════════════════════════════════════
+//  Problem  : 1633. Percentage of Users Attended a Contest
+//  URL      : https://leetcode.com/problems/percentage-of-users-attended-a-contest/submissions/2209182434/?envType=study-plan-v2&envId=top-sql-50
+//  Difficulty : Easy
+//  Language : chooseatype
+//  Solved   : December 4, 2026
+// ═══════════════════════════════════════════════════════
+
+# Write your MySQL query statement below
+SELECT r.contest_id, ROUND(100*(COUNT(r.user_id)/(SELECT COUNT(*) FROM Users)),2) percentage
+FROM Register r
+GROUP BY r.contest_id
+ORDER BY percentage DESC, r.contest_id ASC
