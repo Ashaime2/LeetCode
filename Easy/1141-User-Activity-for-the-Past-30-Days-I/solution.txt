@@ -1,0 +1,13 @@
+// ═══════════════════════════════════════════════════════
+//  Problem  : 1141. User Activity for the Past 30 Days I
+//  URL      : https://leetcode.com/problems/user-activity-for-the-past-30-days-i/submissions/2209233114/?envType=study-plan-v2&envId=top-sql-50
+//  Difficulty : Easy
+//  Language : chooseatype
+//  Solved   : December 4, 2026
+// ═══════════════════════════════════════════════════════
+
+# Write your MySQL query statement below
+SELECT activity_date day, COUNT(DISTINCT user_id) active_users
+FROM Activity
+WHERE activity_date BETWEEN '2019-07-27' - INTERVAL 29 DAY AND '2019-07-27'
+GROUP BY activity_date
