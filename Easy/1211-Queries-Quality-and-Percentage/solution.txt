@@ -1,0 +1,12 @@
+// ═══════════════════════════════════════════════════════
+//  Problem  : 1211. Queries Quality and Percentage
+//  URL      : https://leetcode.com/problems/queries-quality-and-percentage/submissions/2209189382/?envType=study-plan-v2&envId=top-sql-50
+//  Difficulty : Easy
+//  Language : chooseatype
+//  Solved   : December 4, 2026
+// ═══════════════════════════════════════════════════════
+
+# Write your MySQL query statement below
+SELECT query_name, ROUND(AVG(rating/position),2) quality, ROUND(100*SUM(rating<3)/COUNT(rating),2) poor_query_percentage
+FROM Queries
+GROUP BY query_name
