@@ -4,8 +4,8 @@
 
 ## 📊 Progress
 
-![Total](https://img.shields.io/badge/Total-87-blue?style=flat-square)
-![Easy](https://img.shields.io/badge/Easy-64-brightgreen?style=flat-square)
+![Total](https://img.shields.io/badge/Total-88-blue?style=flat-square)
+![Easy](https://img.shields.io/badge/Easy-65-brightgreen?style=flat-square)
 ![Medium](https://img.shields.io/badge/Medium-21-yellow?style=flat-square)
 ![Hard](https://img.shields.io/badge/Hard-2-red?style=flat-square)
 
@@ -72,6 +72,7 @@
 | 0584 | [Find Customer Referee](https://leetcode.com/problems/find-customer-referee/submissions/2208735982/?envType=study-plan-v2&envId=top-sql-50) | 🟢 Easy | `unknown` | Dec 3, 2026 |
 | 0595 | [Big Countries](https://leetcode.com/problems/big-countries/submissions/2208738317/?envType=study-plan-v2&envId=top-sql-50) | 🟢 Easy | `chooseatype` | Dec 3, 2026 |
 | 0596 | [Classes With at Least 5 Students](https://leetcode.com/problems/classes-with-at-least-5-students/submissions/2209235960/?envType=study-plan-v2&envId=top-sql-50) | 🟢 Easy | `chooseatype` | Dec 4, 2026 |
+| 0619 | [Biggest Single Number](https://leetcode.com/problems/biggest-single-number/submissions/2212432412/?envType=study-plan-v2&envId=top-sql-50) | 🟢 Easy | `chooseatype` | Dec 8, 2026 |
 | 0620 | [Not Boring Movies](https://leetcode.com/problems/not-boring-movies/submissions/2209165712/?envType=study-plan-v2&envId=top-sql-50) | 🟢 Easy | `chooseatype` | Dec 4, 2026 |
 | 0628 | [Maximum Product of Three Numbers](https://leetcode.com/problems/maximum-product-of-three-numbers/submissions/2095483630/?envType=daily-question&envId=2026-07-30) | 🟢 Easy | `chooseatype` | Aug 5, 2026 |
 | 1068 | [Product Sales Analysis I](https://leetcode.com/problems/product-sales-analysis-i/submissions/2208749033/?envType=study-plan-v2&envId=top-sql-50) | 🟢 Easy | `chooseatype` | Dec 3, 2026 |
@@ -100,4 +101,4 @@
 | 3536 | [Maximum Product of Two Digits](https://leetcode.com/problems/maximum-product-of-two-digits/submissions/2088755210/?envType=daily-question&envId=2026-07-30) | 🟢 Easy | `chooseatype` | Jul 31, 2026 |
 
 ---
-*Last updated: Tue, 08 Dec 2026 08:38:27 GMT*
+*Last updated: Tue, 08 Dec 2026 14:57:44 GMT*
