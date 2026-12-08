@@ -1,0 +1,16 @@
+// ═══════════════════════════════════════════════════════
+//  Problem  : 1193. Monthly Transactions I
+//  URL      : https://leetcode.com/problems/monthly-transactions-i/submissions/2212508296/?envType=study-plan-v2&envId=top-sql-50
+//  Difficulty : Medium
+//  Language : chooseatype
+//  Solved   : December 8, 2026
+// ═══════════════════════════════════════════════════════
+
+SELECT 
+DATE_FORMAT(trans_date, '%Y-%m') month,
+country,
+COUNT(id) trans_count, 
+COUNT(CASE WHEN state='approved' THEN 1 ELSE null END) approved_count, 
+SUM(amount) trans_total_amount, SUM(IF(state='approved' ,amount,0)) approved_total_amount
+FROM Transactions 
+GROUP BY DATE_FORMAT(trans_date, '%Y-%m'), country
