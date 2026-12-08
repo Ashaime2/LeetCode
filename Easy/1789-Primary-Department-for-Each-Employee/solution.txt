@@ -1,0 +1,19 @@
+// ═══════════════════════════════════════════════════════
+//  Problem  : 1789. Primary Department for Each Employee
+//  URL      : https://leetcode.com/problems/primary-department-for-each-employee/submissions/2212454187/?envType=study-plan-v2&envId=top-sql-50
+//  Difficulty : Easy
+//  Language : chooseatype
+//  Solved   : December 8, 2026
+// ═══════════════════════════════════════════════════════
+
+# Write your MySQL query statement below
+SELECT employee_id, department_id
+FROM Employee
+WHERE primary_flag = 'Y'
+
+UNION 
+
+SELECT employee_id, department_id
+FROM Employee
+GROUP BY employee_id
+HAVING COUNT(employee_id) = 1
