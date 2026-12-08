@@ -1,0 +1,10 @@
+// ═══════════════════════════════════════════════════════
+//  Problem  : 0610. Triangle Judgement
+//  URL      : https://leetcode.com/problems/triangle-judgement/submissions/2212457929/?envType=study-plan-v2&envId=top-sql-50
+//  Difficulty : Easy
+//  Language : unknown
+//  Solved   : December 8, 2026
+// ═══════════════════════════════════════════════════════
+
+# Write your MySQL query statement below
+select *, if(x+y>z and y+z>x and x+z>y, "Yes","No") as triangle from triangle
