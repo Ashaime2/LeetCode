@@ -1,0 +1,22 @@
+// ═══════════════════════════════════════════════════════
+//  Problem  : 1174. Immediate Food Delivery II
+//  URL      : https://leetcode.com/problems/immediate-food-delivery-ii/submissions/2212519836/?envType=study-plan-v2&envId=top-sql-50
+//  Difficulty : Medium
+//  Language : chooseatype
+//  Solved   : December 8, 2026
+// ═══════════════════════════════════════════════════════
+
+WITH FirstOrders AS (
+    SELECT 
+        order_date,
+        customer_pref_delivery_date,
+        ROW_NUMBER() OVER (PARTITION BY customer_id ORDER BY order_date ASC) AS rn
+    FROM Delivery
+)
+SELECT 
+    ROUND(
+        100 * COUNT(CASE WHEN order_date = customer_pref_delivery_date THEN 1 ELSE NULL END) 
+        / COUNT(*), 
+    2) AS immediate_percentage
+FROM FirstOrders
+WHERE rn = 1;
