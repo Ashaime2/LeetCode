@@ -1,0 +1,13 @@
+// ═══════════════════════════════════════════════════════
+//  Problem  : 1978. Employees Whose Manager Left the Company
+//  URL      : https://leetcode.com/problems/employees-whose-manager-left-the-company/submissions/2212461328/?envType=study-plan-v2&envId=top-sql-50
+//  Difficulty : Easy
+//  Language : chooseatype
+//  Solved   : December 8, 2026
+// ═══════════════════════════════════════════════════════
+
+# Write your MySQL query statement below
+SELECT employee_id 
+FROM Employees
+WHERE salary<30000 AND manager_id NOT IN (SELECT employee_id FROM Employees)
+ORDER BY employee_id ASC
