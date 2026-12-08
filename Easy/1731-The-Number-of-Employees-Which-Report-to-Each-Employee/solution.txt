@@ -1,0 +1,15 @@
+// ═══════════════════════════════════════════════════════
+//  Problem  : 1731. The Number of Employees Which Report to Each Employee
+//  URL      : https://leetcode.com/problems/the-number-of-employees-which-report-to-each-employee/submissions/2212448097/?envType=study-plan-v2&envId=top-sql-50
+//  Difficulty : Easy
+//  Language : chooseatype
+//  Solved   : December 8, 2026
+// ═══════════════════════════════════════════════════════
+
+# Write your MySQL query statement below
+SELECT m.employee_id, m.name, COUNT(e.employee_id) reports_count, ROUND(AVG(e.age)) average_age
+FROM Employees e 
+JOIN Employees m
+ON m.employee_id = e.reports_to
+GROUP BY m.employee_id
+ORDER BY m.employee_id ASC
