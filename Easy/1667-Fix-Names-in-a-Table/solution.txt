@@ -1,0 +1,12 @@
+// ═══════════════════════════════════════════════════════
+//  Problem  : 1667. Fix Names in a Table
+//  URL      : https://leetcode.com/problems/fix-names-in-a-table/submissions/2212467570/?envType=study-plan-v2&envId=top-sql-50
+//  Difficulty : Easy
+//  Language : chooseatype
+//  Solved   : December 8, 2026
+// ═══════════════════════════════════════════════════════
+
+# Write your MySQL query statement below
+SELECT user_id, CONCAT(UPPER(LEFT(name,1)), LOWER(SUBSTRING(name,2))) name
+FROM Users
+ORDER BY user_id ASC
