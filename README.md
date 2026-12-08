@@ -4,9 +4,9 @@
 
 ## 📊 Progress
 
-![Total](https://img.shields.io/badge/Total-98-blue?style=flat-square)
+![Total](https://img.shields.io/badge/Total-99-blue?style=flat-square)
 ![Easy](https://img.shields.io/badge/Easy-73-brightgreen?style=flat-square)
-![Medium](https://img.shields.io/badge/Medium-23-yellow?style=flat-square)
+![Medium](https://img.shields.io/badge/Medium-24-yellow?style=flat-square)
 ![Hard](https://img.shields.io/badge/Hard-2-red?style=flat-square)
 
 | # | Problem | Difficulty | Language | Solved |
@@ -84,6 +84,7 @@
 | 1075 | [Project Employees I](https://leetcode.com/problems/project-employees-i/submissions/2209176884/?envType=study-plan-v2&envId=top-sql-50) | 🟢 Easy | `MySQL` | Dec 4, 2026 |
 | 1141 | [User Activity for the Past 30 Days I](https://leetcode.com/problems/user-activity-for-the-past-30-days-i/submissions/2209233114/?envType=study-plan-v2&envId=top-sql-50) | 🟢 Easy | `chooseatype` | Dec 4, 2026 |
 | 1148 | [Article Views I](https://leetcode.com/problems/article-views-i/submissions/2208740086/?envType=study-plan-v2&envId=top-sql-50) | 🟢 Easy | `chooseatype` | Dec 3, 2026 |
+| 1174 | [Immediate Food Delivery II](https://leetcode.com/problems/immediate-food-delivery-ii/submissions/2212519836/?envType=study-plan-v2&envId=top-sql-50) | 🟡 Medium | `chooseatype` | Dec 8, 2026 |
 | 1193 | [Monthly Transactions I](https://leetcode.com/problems/monthly-transactions-i/?envType=study-plan-v2&envId=top-sql-50) | 🟡 Medium | `MySQL` | Dec 8, 2026 |
 | 1193 | [Monthly Transactions I](https://leetcode.com/problems/monthly-transactions-i/submissions/2212508296/?envType=study-plan-v2&envId=top-sql-50) | 🟡 Medium | `chooseatype` | Dec 8, 2026 |
 | 1211 | [Queries Quality and Percentage](https://leetcode.com/problems/queries-quality-and-percentage/submissions/2209189382/?envType=study-plan-v2&envId=top-sql-50) | 🟢 Easy | `chooseatype` | Dec 4, 2026 |
@@ -111,4 +112,4 @@
 | 3536 | [Maximum Product of Two Digits](https://leetcode.com/problems/maximum-product-of-two-digits/submissions/2088755210/?envType=daily-question&envId=2026-07-30) | 🟢 Easy | `chooseatype` | Jul 31, 2026 |
 
 ---
-*Last updated: Tue, 08 Dec 2026 16:27:01 GMT*
+*Last updated: Tue, 08 Dec 2026 16:39:24 GMT*
