@@ -4,8 +4,8 @@
 
 ## 📊 Progress
 
-![Total](https://img.shields.io/badge/Total-94-blue?style=flat-square)
-![Easy](https://img.shields.io/badge/Easy-71-brightgreen?style=flat-square)
+![Total](https://img.shields.io/badge/Total-95-blue?style=flat-square)
+![Easy](https://img.shields.io/badge/Easy-72-brightgreen?style=flat-square)
 ![Medium](https://img.shields.io/badge/Medium-21-yellow?style=flat-square)
 ![Hard](https://img.shields.io/badge/Hard-2-red?style=flat-square)
 
@@ -88,6 +88,7 @@
 | 1280 | [Students and Examinations](https://leetcode.com/problems/students-and-examinations/submissions/2208781621/?envType=study-plan-v2&envId=top-sql-50) | 🟢 Easy | `chooseatype` | Dec 3, 2026 |
 | 1280 | [Students and Examinations](https://leetcode.com/problems/students-and-examinations/submissions/2208781621/?envType=study-plan-v2&envId=top-sql-50) | 🟢 Easy | `MySQL` | Dec 3, 2026 |
 | 1378 | [Replace Employee ID With The Unique Identifier](https://leetcode.com/problems/replace-employee-id-with-the-unique-identifier/submissions/2208746710/?envType=study-plan-v2&envId=top-sql-50) | 🟢 Easy | `chooseatype` | Dec 3, 2026 |
+| 1527 | [Patients With a Condition](https://leetcode.com/problems/patients-with-a-condition/submissions/2212476323/?envType=study-plan-v2&envId=top-sql-50) | 🟢 Easy | `chooseatype` | Dec 8, 2026 |
 | 1581 | [Customer Who Visited but Did Not Make Any Transactions](https://leetcode.com/problems/customer-who-visited-but-did-not-make-any-transactions/submissions/2208754409/?envType=study-plan-v2&envId=top-sql-50) | 🟢 Easy | `chooseatype` | Dec 3, 2026 |
 | 1633 | [Percentage of Users Attended a Contest](https://leetcode.com/problems/percentage-of-users-attended-a-contest/submissions/2209182434/?envType=study-plan-v2&envId=top-sql-50) | 🟢 Easy | `chooseatype` | Dec 4, 2026 |
 | 1661 | [Average Time of Process per Machine](https://leetcode.com/problems/average-time-of-process-per-machine/submissions/2208769882/?envType=study-plan-v2&envId=top-sql-50) | 🟢 Easy | `chooseatype` | Dec 3, 2026 |
@@ -107,4 +108,4 @@
 | 3536 | [Maximum Product of Two Digits](https://leetcode.com/problems/maximum-product-of-two-digits/submissions/2088755210/?envType=daily-question&envId=2026-07-30) | 🟢 Easy | `chooseatype` | Jul 31, 2026 |
 
 ---
-*Last updated: Tue, 08 Dec 2026 15:41:09 GMT*
+*Last updated: Tue, 08 Dec 2026 15:51:35 GMT*
