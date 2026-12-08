@@ -4,8 +4,8 @@
 
 ## 📊 Progress
 
-![Total](https://img.shields.io/badge/Total-95-blue?style=flat-square)
-![Easy](https://img.shields.io/badge/Easy-72-brightgreen?style=flat-square)
+![Total](https://img.shields.io/badge/Total-96-blue?style=flat-square)
+![Easy](https://img.shields.io/badge/Easy-73-brightgreen?style=flat-square)
 ![Medium](https://img.shields.io/badge/Medium-21-yellow?style=flat-square)
 ![Hard](https://img.shields.io/badge/Hard-2-red?style=flat-square)
 
@@ -65,6 +65,7 @@
 | 0168 | [Excel Sheet Column Title](https://leetcode.com/problems/excel-sheet-column-title/) | 🟢 Easy | `chooseatype` | Jul 30, 2026 |
 | 0169 | [Majority Element](https://leetcode.com/problems/majority-element/) | 🟢 Easy | `Python` | Jul 29, 2026 |
 | 0169 | [Majority Element](https://leetcode.com/problems/majority-element/submissions/2086263561/) | 🟢 Easy | `chooseatype` | Jul 29, 2026 |
+| 0196 | [Delete Duplicate Emails](https://leetcode.com/problems/delete-duplicate-emails/submissions/2212481834/?envType=study-plan-v2&envId=top-sql-50) | 🟢 Easy | `chooseatype` | Dec 8, 2026 |
 | 0197 | [Rising Temperature](https://leetcode.com/problems/rising-temperature/submissions/2208759540/?envType=study-plan-v2&envId=top-sql-50) | 🟢 Easy | `chooseatype` | Dec 3, 2026 |
 | 0570 | [Managers with at Least 5 Direct Reports](https://leetcode.com/problems/managers-with-at-least-5-direct-reports/submissions/2208795009/?envType=study-plan-v2&envId=top-sql-50) | 🟡 Medium | `chooseatype` | Dec 3, 2026 |
 | 0570 | [Managers with at Least 5 Direct Reports](https://leetcode.com/problems/managers-with-at-least-5-direct-reports/submissions/2208795009/?envType=study-plan-v2&envId=top-sql-50) | 🟡 Medium | `MySQL` | Dec 3, 2026 |
@@ -108,4 +109,4 @@
 | 3536 | [Maximum Product of Two Digits](https://leetcode.com/problems/maximum-product-of-two-digits/submissions/2088755210/?envType=daily-question&envId=2026-07-30) | 🟢 Easy | `chooseatype` | Jul 31, 2026 |
 
 ---
-*Last updated: Tue, 08 Dec 2026 15:51:35 GMT*
+*Last updated: Tue, 08 Dec 2026 15:57:58 GMT*
