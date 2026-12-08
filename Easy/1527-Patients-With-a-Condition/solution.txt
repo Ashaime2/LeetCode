@@ -1,0 +1,13 @@
+// ═══════════════════════════════════════════════════════
+//  Problem  : 1527. Patients With a Condition
+//  URL      : https://leetcode.com/problems/patients-with-a-condition/submissions/2212476323/?envType=study-plan-v2&envId=top-sql-50
+//  Difficulty : Easy
+//  Language : chooseatype
+//  Solved   : December 8, 2026
+// ═══════════════════════════════════════════════════════
+
+# Write your MySQL query statement below
+SELECT patient_id, patient_name, conditions
+FROM Patients
+WHERE conditions LIKE '% DIAB1%'
+OR conditions LIKE 'DIAB1%'
