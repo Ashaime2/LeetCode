@@ -1,0 +1,12 @@
+// ═══════════════════════════════════════════════════════
+//  Problem  : 1729. Find Followers Count
+//  URL      : https://leetcode.com/problems/find-followers-count/submissions/2212169378/?envType=study-plan-v2&envId=top-sql-50
+//  Difficulty : Easy
+//  Language : chooseatype
+//  Solved   : December 8, 2026
+// ═══════════════════════════════════════════════════════
+
+# Write your MySQL query statement below
+SELECT user_id, COUNT(DISTINCT follower_id) followers_count 
+FROM Followers 
+GROUP BY user_id
