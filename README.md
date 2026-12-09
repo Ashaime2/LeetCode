@@ -4,9 +4,9 @@
 
 ## 📊 Progress
 
-![Total](https://img.shields.io/badge/Total-103-blue?style=flat-square)
+![Total](https://img.shields.io/badge/Total-104-blue?style=flat-square)
 ![Easy](https://img.shields.io/badge/Easy-73-brightgreen?style=flat-square)
-![Medium](https://img.shields.io/badge/Medium-28-yellow?style=flat-square)
+![Medium](https://img.shields.io/badge/Medium-29-yellow?style=flat-square)
 ![Hard](https://img.shields.io/badge/Hard-2-red?style=flat-square)
 
 | # | Problem | Difficulty | Language | Solved |
@@ -95,6 +95,7 @@
 | 1251 | [Average Selling Price](https://leetcode.com/problems/average-selling-price/submissions/2209172539/?envType=study-plan-v2&envId=top-sql-50) | 🟢 Easy | `chooseatype` | Dec 4, 2026 |
 | 1280 | [Students and Examinations](https://leetcode.com/problems/students-and-examinations/submissions/2208781621/?envType=study-plan-v2&envId=top-sql-50) | 🟢 Easy | `chooseatype` | Dec 3, 2026 |
 | 1280 | [Students and Examinations](https://leetcode.com/problems/students-and-examinations/submissions/2208781621/?envType=study-plan-v2&envId=top-sql-50) | 🟢 Easy | `MySQL` | Dec 3, 2026 |
+| 1341 | [Movie Rating](https://leetcode.com/problems/movie-rating/submissions/2213252343/?envType=study-plan-v2&envId=top-sql-50) | 🟡 Medium | `chooseatype` | Dec 9, 2026 |
 | 1378 | [Replace Employee ID With The Unique Identifier](https://leetcode.com/problems/replace-employee-id-with-the-unique-identifier/submissions/2208746710/?envType=study-plan-v2&envId=top-sql-50) | 🟢 Easy | `chooseatype` | Dec 3, 2026 |
 | 1527 | [Patients With a Condition](https://leetcode.com/problems/patients-with-a-condition/submissions/2212476323/?envType=study-plan-v2&envId=top-sql-50) | 🟢 Easy | `chooseatype` | Dec 8, 2026 |
 | 1581 | [Customer Who Visited but Did Not Make Any Transactions](https://leetcode.com/problems/customer-who-visited-but-did-not-make-any-transactions/submissions/2208754409/?envType=study-plan-v2&envId=top-sql-50) | 🟢 Easy | `chooseatype` | Dec 3, 2026 |
@@ -116,4 +117,4 @@
 | 3536 | [Maximum Product of Two Digits](https://leetcode.com/problems/maximum-product-of-two-digits/submissions/2088755210/?envType=daily-question&envId=2026-07-30) | 🟢 Easy | `chooseatype` | Jul 31, 2026 |
 
 ---
-*Last updated: Wed, 09 Dec 2026 14:14:03 GMT*
+*Last updated: Wed, 09 Dec 2026 14:57:35 GMT*
