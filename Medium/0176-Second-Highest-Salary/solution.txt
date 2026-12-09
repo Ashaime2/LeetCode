@@ -1,0 +1,13 @@
+// ═══════════════════════════════════════════════════════
+//  Problem  : 0176. Second Highest Salary
+//  URL      : https://leetcode.com/problems/second-highest-salary/submissions/2213255897/?envType=study-plan-v2&envId=top-sql-50
+//  Difficulty : Medium
+//  Language : chooseatype
+//  Solved   : December 9, 2026
+// ═══════════════════════════════════════════════════════
+
+# Write your MySQL query statement below
+SELECT(
+    SELECT DISTINCT salary FROM Employee
+    ORDER BY salary DESC 
+    LIMIT 1 OFFSET 1) AS SecondHighestSalary
