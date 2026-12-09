@@ -1,0 +1,18 @@
+// ═══════════════════════════════════════════════════════
+//  Problem  : 0180. Consecutive Numbers
+//  URL      : https://leetcode.com/problems/consecutive-numbers/submissions/2213222254/?envType=study-plan-v2&envId=top-sql-50
+//  Difficulty : Medium
+//  Language : chooseatype
+//  Solved   : December 9, 2026
+// ═══════════════════════════════════════════════════════
+
+# Write your MySQL query statement below
+WITH cons AS (
+    SELECT 
+    num, 
+    LAG(num,1) OVER (ORDER BY id) num_prec_1,
+    LAG(num,2) OVER (ORDER BY id) num_prec_2
+    FROM Logs
+)
+SELECT DISTINCT num ConsecutiveNums FROM cons
+WHERE num = num_prec_1 AND num = num_prec_2
