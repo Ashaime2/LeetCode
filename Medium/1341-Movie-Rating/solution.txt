@@ -1,0 +1,23 @@
+// ═══════════════════════════════════════════════════════
+//  Problem  : 1341. Movie Rating
+//  URL      : https://leetcode.com/problems/movie-rating/submissions/2213252343/?envType=study-plan-v2&envId=top-sql-50
+//  Difficulty : Medium
+//  Language : chooseatype
+//  Solved   : December 9, 2026
+// ═══════════════════════════════════════════════════════
+
+# Write your MySQL query statement below
+(SELECT u.name results
+FROM Users u JOIN MovieRating mr ON mr.user_id = u.user_id
+GROUP BY mr.user_id
+ORDER BY COUNT(mr.rating) DESC, u.name ASC
+LIMIT 1)
+
+UNION ALL
+
+(SELECT m.title
+FROM Movies m JOIN MovieRating mr ON mr.movie_id = m.movie_id
+WHERE DATE(mr.created_at) LIKE '2020-02%'
+GROUP BY mr.movie_id
+ORDER BY AVG(mr.rating) DESC, m.title ASC
+LIMIT 1)
